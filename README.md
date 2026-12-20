@@ -123,4 +123,4 @@ Planned, **not implemented yet**:
 
 ## Credits
 
-Sound and music assets are Roblox library assets referenced by ID. 3D models were created with [Tripo 3D](https://www.tripo3d.ai).
+Sound and music assets are Roblox library assets referenced by ID.
